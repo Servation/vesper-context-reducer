@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Project specifics
+test_vault/
+PRD.md
